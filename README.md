@@ -4,14 +4,9 @@ Claude が自走で作った試作ゲームの置き場。気に入ったもの�
 
 公開先: https://masato-masa.github.io/all-game-extra/
 
-★ は「面白い」と言われて UI を磨き込み中のもの（ねこのおふろ・ねこのみずたまり・ねこのむれづくり）。
 
 | ゲーム | ジャンル | 状態 | 公開日 | 遊ぶ | リポジトリ |
 | --- | --- | --- | --- | --- | --- |
-| ★ねこのおふろ | ひとりで考える論理パズル | 公開中（お気に入り・UI 磨き込み中） | 2026-11-30 | https://masato-masa.github.io/neko-ofuro/ | [neko-ofuro](https://github.com/masato-masa/neko-ofuro) |
-| ★ねこのみずたまり | ひとりで考える論理パズル | 公開中（お気に入り・UI 磨き込み中） | 2026-11-30 | https://masato-masa.github.io/neko-mizutamari/ | [neko-mizutamari](https://github.com/masato-masa/neko-mizutamari) |
-| ★ねこのむれづくり | ひとりで考える論理パズル | 公開中（お気に入り・UI 磨き込み中） | 2026-11-30 | https://masato-masa.github.io/neko-murezukuri/ | [neko-murezukuri](https://github.com/masato-masa/neko-murezukuri) |
-| ながれのパイプ | ひとりで考える論理パズル | 公開中 | 2026-12-03 | https://masato-masa.github.io/nagare-pipe/ | [nagare-pipe](https://github.com/masato-masa/nagare-pipe) |
 | ねこのうきしま | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/neko-ukishima/ | [neko-ukishima](https://github.com/masato-masa/neko-ukishima) |
 | ねこのおすそわけ | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/neko-osusowake/ | [neko-osusowake](https://github.com/masato-masa/neko-osusowake) |
 | ねこのほしぞら | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/neko-hoshizora/ | [neko-hoshizora](https://github.com/masato-masa/neko-hoshizora) |
