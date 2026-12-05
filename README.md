@@ -36,5 +36,9 @@ Claude が自走で作った試作ゲームの置き場。気に入ったもの�
 | ぎゅうぎゅうバス | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/gyugyu-bus/ | [gyugyu-bus](https://github.com/masato-masa/gyugyu-bus) |
 | あわせどうぶつ | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/awase-doubutsu/ | [awase-doubutsu](https://github.com/masato-masa/awase-doubutsu) |
 | ねこタワー | タイミング・アクション | 公開中 | 2026-11-29 | https://masato-masa.github.io/neko-tower/ | [neko-tower](https://github.com/masato-masa/neko-tower) |
+| ねこのおふろ | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/neko-ofuro/ | [neko-ofuro](https://github.com/masato-masa/neko-ofuro) |
+| ひっくりパンケーキ | すべる・動かす・ならべる | 公開中 | 2026-11-23 | https://masato-masa.github.io/pancake-flip/ | [pancake-flip](https://github.com/masato-masa/pancake-flip) |
+| とりっこ | カード・対戦・戦略 | 公開中 | 2026-11-22 | https://masato-masa.github.io/torikko/ | [torikko](https://github.com/masato-masa/torikko) |
+| ガゾデュエル | カード・対戦・戦略 | 公開中 | 2026-11-06 | https://masato-masa.github.io/gazo-duel/ | [gazo-duel](https://github.com/masato-masa/gazo-duel) |
 
 一覧は `index.html` 1枚だけの静的ページ（all-game と同じ作り）。ゲームを増やしたら、該当ジャンルの見出しの下に `.row` を1つ（`data-added` に公開日）と、この表に1行足す。正式化したら all-game へ `.row` と表の行を移す。
