@@ -25,7 +25,6 @@ Claude が自走で作った試作ゲームの置き場。気に入ったもの�
 | えがきロジック | ひとりで考える論理パズル | 公開中 | 2026-11-29 | https://masato-masa.github.io/egaki-logic/ | [egaki-logic](https://github.com/masato-masa/egaki-logic) |
 | なぞりんぼ | ひとりで考える論理パズル | 公開中 | 2026-11-29 | https://masato-masa.github.io/nazorinbo/ | [nazorinbo](https://github.com/masato-masa/nazorinbo) |
 | どうぶつナンプレ | ひとりで考える論理パズル | 公開中 | 2026-11-29 | https://masato-masa.github.io/doubutsu-nanpure/ | [doubutsu-nanpure](https://github.com/masato-masa/doubutsu-nanpure) |
-| じしゃくにゃん | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/jishaku-nyan/ | [jishaku-nyan](https://github.com/masato-masa/jishaku-nyan) |
 | くるくるにゃんこ | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/kurukuru-nyanko/ | [kurukuru-nyanko](https://github.com/masato-masa/kurukuru-nyanko) |
 | けいとほどき | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/keito-hodoki/ | [keito-hodoki](https://github.com/masato-masa/keito-hodoki) |
 | ころころさいころ | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/korokoro-saikoro/ | [korokoro-saikoro](https://github.com/masato-masa/korokoro-saikoro) |
@@ -36,7 +35,6 @@ Claude が自走で作った試作ゲームの置き場。気に入ったもの�
 | ぎゅうぎゅうバス | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/gyugyu-bus/ | [gyugyu-bus](https://github.com/masato-masa/gyugyu-bus) |
 | あわせどうぶつ | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/awase-doubutsu/ | [awase-doubutsu](https://github.com/masato-masa/awase-doubutsu) |
 | ねこタワー | タイミング・アクション | 公開中 | 2026-11-29 | https://masato-masa.github.io/neko-tower/ | [neko-tower](https://github.com/masato-masa/neko-tower) |
-| ねこのおふろ | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/neko-ofuro/ | [neko-ofuro](https://github.com/masato-masa/neko-ofuro) |
 | ひっくりパンケーキ | すべる・動かす・ならべる | 公開中 | 2026-11-23 | https://masato-masa.github.io/pancake-flip/ | [pancake-flip](https://github.com/masato-masa/pancake-flip) |
 | とりっこ | カード・対戦・戦略 | 公開中 | 2026-11-22 | https://masato-masa.github.io/torikko/ | [torikko](https://github.com/masato-masa/torikko) |
 | ガゾデュエル | カード・対戦・戦略 | 公開中 | 2026-11-06 | https://masato-masa.github.io/gazo-duel/ | [gazo-duel](https://github.com/masato-masa/gazo-duel) |
