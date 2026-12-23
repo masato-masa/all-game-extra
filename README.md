@@ -26,11 +26,8 @@ Claude が自走で作った試作ゲームの置き場。気に入ったもの�
 | なぞりんぼ | ひとりで考える論理パズル | 公開中 | 2026-11-29 | https://masato-masa.github.io/nazorinbo/ | [nazorinbo](https://github.com/masato-masa/nazorinbo) |
 | どうぶつナンプレ | ひとりで考える論理パズル | 公開中 | 2026-11-29 | https://masato-masa.github.io/doubutsu-nanpure/ | [doubutsu-nanpure](https://github.com/masato-masa/doubutsu-nanpure) |
 | くるくるにゃんこ | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/kurukuru-nyanko/ | [kurukuru-nyanko](https://github.com/masato-masa/kurukuru-nyanko) |
-| けいとほどき | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/keito-hodoki/ | [keito-hodoki](https://github.com/masato-masa/keito-hodoki) |
 | ころころさいころ | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/korokoro-saikoro/ | [korokoro-saikoro](https://github.com/masato-masa/korokoro-saikoro) |
-| ねこのひっこし | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/neko-hikkoshi/ | [neko-hikkoshi](https://github.com/masato-masa/neko-hikkoshi) |
 | ジュースならべ | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/juice-sort/ | [juice-sort](https://github.com/masato-masa/juice-sort) |
-| ペンギンすべり | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/penguin-slide/ | [penguin-slide](https://github.com/masato-masa/penguin-slide) |
 | ピースぴったり | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/piece-pittari/ | [piece-pittari](https://github.com/masato-masa/piece-pittari) |
 | ぎゅうぎゅうバス | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/gyugyu-bus/ | [gyugyu-bus](https://github.com/masato-masa/gyugyu-bus) |
 | あわせどうぶつ | すべる・動かす・ならべる | 公開中 | 2026-11-29 | https://masato-masa.github.io/awase-doubutsu/ | [awase-doubutsu](https://github.com/masato-masa/awase-doubutsu) |
