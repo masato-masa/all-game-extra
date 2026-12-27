@@ -13,11 +13,8 @@ Claude が自走で作った試作ゲームの置き場。気に入ったもの�
 | ねこのふなあそび | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/neko-funaasobi/ | [neko-funaasobi](https://github.com/masato-masa/neko-funaasobi) |
 | ねこのまるまる | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/neko-marumaru/ | [neko-marumaru](https://github.com/masato-masa/neko-marumaru) |
 | ねこのしかく | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/neko-no-shikaku/ | [neko-no-shikaku](https://github.com/masato-masa/neko-no-shikaku) |
-| ねこのみはらし | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/neko-miharashi/ | [neko-miharashi](https://github.com/masato-masa/neko-miharashi) |
-| ひとりにゃん | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/hitori-nyan/ | [hitori-nyan](https://github.com/masato-masa/hitori-nyan) |
 | ぱたぱたリバーシ | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/patapata-reversi/ | [patapata-reversi](https://github.com/masato-masa/patapata-reversi) |
 | ぱくぱくにゃん | ひとりで考える論理パズル | 公開中 | 2026-11-30 | https://masato-masa.github.io/pakupaku-nyan/ | [pakupaku-nyan](https://github.com/masato-masa/pakupaku-nyan) |
-| にゃんつなぎ | ひとりで考える論理パズル | 公開中 | 2026-11-29 | https://masato-masa.github.io/nyan-tsunagi/ | [nyan-tsunagi](https://github.com/masato-masa/nyan-tsunagi) |
 | ねこのさんぽみち | ひとりで考える論理パズル | 公開中 | 2026-11-29 | https://masato-masa.github.io/neko-sanpo/ | [neko-sanpo](https://github.com/masato-masa/neko-sanpo) |
 | ねこのあかり | ひとりで考える論理パズル | 公開中 | 2026-11-29 | https://masato-masa.github.io/neko-akari/ | [neko-akari](https://github.com/masato-masa/neko-akari) |
 | テントむら | ひとりで考える論理パズル | 公開中 | 2026-11-29 | https://masato-masa.github.io/tent-village/ | [tent-village](https://github.com/masato-masa/tent-village) |
